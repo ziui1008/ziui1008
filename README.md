@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- 顶部动态 Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3b4261,100:7aa2f7&height=200&section=header&text=ZIUI%20Tech&fontSize=56&fontColor=c0caf5&fontAlignY=38&desc=Independent%20Tools%2C%20AI%20Agents%20%26%20Playful%20Web%20Systems&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="ZIUI Tech Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3b4261,100:7aa2f7&height=200&section=header&text=ZIUI%20Tech&fontSize=56&fontColor=c0caf5&fontAlignY=38&desc=Independent%20Tools%20%7C%20AI%20Agents%20%7C%20Playful%20Web%20Systems&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="ZIUI Tech Banner" />
 
 <!-- 动态打字机标语 -->
 <a href="https://ziui1008.top">
